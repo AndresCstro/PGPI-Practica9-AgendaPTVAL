@@ -1,0 +1,8 @@
+Requisitos de accesibilidad:
+
+- Utilización de pictogramas ARASAAC.
+- Textos en lectura fácil.
+- Apoyo mediante instrucciones de audio.
+- Contraste adecuado de colores.
+
+Estado: Requisitos iniciales definidos.
