@@ -1,0 +1,8 @@
+Tarea 1: Interfaz accesible
+
+Pantalla de inicio:
+- Acceso mediante pictogramas.
+- Botones grandes y fácilmente identificables.
+- Navegación simplificada.
+
+Estado: Inicialización de la tarea.
