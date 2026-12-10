@@ -6,3 +6,9 @@ Pantalla de inicio:
 - Navegación simplificada.
 
 Estado: Inicialización de la tarea.
+
+Mejoras realizadas por Andrés:
+
+- Incorporación de botones de navegación con pictogramas.
+- Diferenciación visual de las actividades mediante colores.
+- Acceso directo a las actividades del día.
