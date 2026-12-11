@@ -1,0 +1,8 @@
+Sistema de avisos de la agenda accesible
+
+Funcionalidades:
+- Recordatorios de actividades programadas.
+- Avisos visuales mediante pictogramas.
+- Notificaciones para actividades pendientes.
+
+Estado: Definición inicial.
