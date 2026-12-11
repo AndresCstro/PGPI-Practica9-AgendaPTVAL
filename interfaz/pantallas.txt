@@ -1,0 +1,21 @@
+Tarea 1: Interfaz accesible
+
+Pantalla de inicio:
+- Acceso mediante pictogramas.
+- Botones grandes y fácilmente identificables.
+- Navegación simplificada.
+
+Estado: Inicialización de la tarea.
+
+Mejoras realizadas por Andrés:
+
+- Incorporación de botones de navegación con pictogramas.
+- Diferenciación visual de las actividades mediante colores.
+- Acceso directo a las actividades del día.
+
+Mejoras realizadas por Mouad:
+
+- Incorporación de una pantalla para consultar
+  las tareas pendientes.
+- Representación visual del progreso de cada actividad.
+- Botón para regresar fácilmente al menú principal.

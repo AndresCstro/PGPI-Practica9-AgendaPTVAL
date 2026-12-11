@@ -1,0 +1,20 @@
+Requisitos de accesibilidad:
+
+- Utilización de pictogramas ARASAAC.
+- Textos en lectura fácil.
+- Apoyo mediante instrucciones de audio.
+- Contraste adecuado de colores.
+
+Estado: Requisitos iniciales definidos.
+
+Mejoras realizadas por Andrés:
+
+- Incorporación de instrucciones mediante audio.
+- Compatibilidad con distintos tamaños de pantalla.
+- Posibilidad de ampliar el tamaño de los elementos visuales.
+
+Mejoras realizadas por Mouad:
+
+- Incorporación de mensajes de confirmación visuales.
+- Posibilidad de repetir las instrucciones de audio.
+- Simplificación de los textos mostrados al alumnado.
