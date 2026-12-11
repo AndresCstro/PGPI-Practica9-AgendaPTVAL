@@ -19,3 +19,19 @@ Mejoras realizadas por Andrés:
 - Posibilidad de configurar la antelación de los recordatorios.
 - Avisos mediante pictogramas adaptados al alumnado.
 - Notificación cuando una actividad cambia de horario.
+
+Corrección de incidencia PTVAL-1:
+
+Problema detectado:
+Los avisos de actividades mostraban únicamente texto,
+sin incluir el pictograma correspondiente.
+
+Solución aplicada:
+- Se incorpora un pictograma asociado a cada aviso.
+- Se establece un pictograma predeterminado cuando
+  la actividad no tiene uno asignado.
+- Se mantiene el texto como apoyo al pictograma.
+- Se comprueba que los avisos sean comprensibles
+  para el alumnado.
+
+Estado: Incidencia corregida (simulación académica).
