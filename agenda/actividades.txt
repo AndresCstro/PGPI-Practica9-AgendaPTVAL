@@ -1,0 +1,11 @@
+Tarea 2: Gestión de actividades
+
+La aplicación permitirá al alumnado consultar
+y organizar sus actividades diarias.
+
+Funcionalidades:
+- Crear actividades personales.
+- Consultar las tareas pendientes.
+- Marcar actividades como completadas.
+
+Estado: Inicialización de la tarea.
