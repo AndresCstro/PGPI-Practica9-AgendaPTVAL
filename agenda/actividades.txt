@@ -15,3 +15,10 @@ Mejoras realizadas por Mouad:
 - Organización de las actividades por categorías.
 - Posibilidad de establecer prioridades.
 - Visualización de actividades completadas.
+
+Mejoras realizadas por Andrés:
+
+- Incorporación de fechas y horarios para cada actividad.
+- Posibilidad de modificar o eliminar actividades.
+- Visualización de las actividades ordenadas cronológicamente.
+- Identificación de las actividades pendientes del día.
