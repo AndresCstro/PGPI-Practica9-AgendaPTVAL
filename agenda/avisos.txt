@@ -12,3 +12,10 @@ Mejoras realizadas por Mouad:
 - Configuración de recordatorios personalizados.
 - Posibilidad de activar avisos sonoros.
 - Confirmación visual al completar una actividad.
+
+Mejoras realizadas por Andrés:
+
+- Incorporación de avisos antes del inicio de cada actividad.
+- Posibilidad de configurar la antelación de los recordatorios.
+- Avisos mediante pictogramas adaptados al alumnado.
+- Notificación cuando una actividad cambia de horario.
