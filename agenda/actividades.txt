@@ -9,3 +9,9 @@ Funcionalidades:
 - Marcar actividades como completadas.
 
 Estado: Inicialización de la tarea.
+
+Mejoras realizadas por Mouad:
+
+- Organización de las actividades por categorías.
+- Posibilidad de establecer prioridades.
+- Visualización de actividades completadas.

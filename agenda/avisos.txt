@@ -6,3 +6,9 @@ Funcionalidades:
 - Notificaciones para actividades pendientes.
 
 Estado: Definición inicial.
+
+Mejoras realizadas por Mouad:
+
+- Configuración de recordatorios personalizados.
+- Posibilidad de activar avisos sonoros.
+- Confirmación visual al completar una actividad.
